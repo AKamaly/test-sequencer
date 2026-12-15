@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.3 (2026-12-15)
 
 - Windows fixes, contributed by cophitho: batch files (`.bat`/`.cmd`) launch through `cmd.exe`;
   Abort and timeouts stop the whole process tree (`taskkill /T`); batch arguments containing `"`, `%`

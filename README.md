@@ -213,10 +213,10 @@ TestFlow account; its code is not part of this repository. Everything in Test Se
 
 | Platform | Installer |
 |---|---|
-| macOS, Apple Silicon | [Test-Sequencer-0.1.2-mac-arm64.dmg](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.2/Test-Sequencer-0.1.2-mac-arm64.dmg) |
-| macOS, Intel | [Test-Sequencer-0.1.2-mac-x64.dmg](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.2/Test-Sequencer-0.1.2-mac-x64.dmg) |
-| Windows x64 | [Test-Sequencer-0.1.2-win-x64-setup.exe](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.2/Test-Sequencer-0.1.2-win-x64-setup.exe) |
-| Linux x64 | [Test-Sequencer-0.1.2-linux-x86_64.AppImage](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.2/Test-Sequencer-0.1.2-linux-x86_64.AppImage) |
+| macOS, Apple Silicon | [Test-Sequencer-0.1.3-mac-arm64.dmg](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.3/Test-Sequencer-0.1.3-mac-arm64.dmg) |
+| macOS, Intel | [Test-Sequencer-0.1.3-mac-x64.dmg](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.3/Test-Sequencer-0.1.3-mac-x64.dmg) |
+| Windows x64 | [Test-Sequencer-0.1.3-win-x64-setup.exe](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.3/Test-Sequencer-0.1.3-win-x64-setup.exe) |
+| Linux x64 | [Test-Sequencer-0.1.3-linux-x86_64.AppImage](https://github.com/AKamaly/test-sequencer/releases/download/v0.1.3/Test-Sequencer-0.1.3-linux-x86_64.AppImage) |
 
 The builds are unsigned for now. On macOS, open it once, dismiss the warning, then go to System Settings > Privacy & Security
 and choose Open Anyway. On Windows, choose More info, then Run anyway, if SmartScreen warns.
