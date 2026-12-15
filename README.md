@@ -358,8 +358,11 @@ flowchart LR
 
 - **Alpha.** Tested on macOS against simulated instruments. It has not yet been run against
   real benches by outside users.
-- **Windows-only paths are written but not yet tested on Windows:** the .NET Framework
-  host, COM servers, 32-bit DLLs and the LabVIEW Runtime route.
+- **Windows is partly verified.** A contributor ran the test suite on a Windows CI runner and fixed
+  what it found: batch files (`.bat`/`.cmd`) launch through `cmd.exe`, Abort and timeouts stop the
+  whole process tree, and batch arguments that `cmd.exe` cannot carry literally (`"`, `%`, line
+  breaks) are refused. Not yet tested on a real Windows station: the .NET Framework host, COM
+  servers, 32-bit DLLs and the LabVIEW Runtime route.
 - **Binary `.seq` files need TestStand's converter** (or the TestFlow add-on) once; there is
   no native binary reader.
 - **Format details are checked against our own fixtures and one file saved by TestStand.**

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Windows fixes, contributed by cophitho: batch files (`.bat`/`.cmd`) launch through `cmd.exe`;
+  Abort and timeouts stop the whole process tree (`taskkill /T`); batch arguments containing `"`, `%`
+  or a line break are refused before launch, so they cannot inject a second command; the Deployment
+  Utility treats names that differ only in case as one file for a Windows station.
+
 ## 0.1.2 (2026-12-15)
 
 - The TestFlow Agent moved to TestFlow's web app. The TestFlow Agent button opens it in your browser; the
